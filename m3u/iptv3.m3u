@@ -153,6 +153,10 @@ http://192.168.2.1:9527/rtp/233.50.201.65:5140?fcc=115.233.41.137:8027
 http://192.168.2.1:9527/rtp/233.50.200.169:5140?fcc=115.233.41.137:8027
 #EXTINF:-1 tvg-id="中国教育4台" tvg-name="中国教育4台" tvg-logo="https://cdn.jsdelivr.net/gh/XSFTC/MY-IPTV@main/logo/CETV4.png" group-title="卫视" catchup="default" catchup-source="rtsp://115.233.41.137/TVOD/88888888/224/3221229437/112299823.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CETV-4
 http://192.168.2.1:9527/rtp/233.50.200.174:5140?fcc=115.233.41.137:8027
+#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="https://cdn.jsdelivr.net/gh/XSFTC/MY-IPTV@main/logo/凤凰中文.png" group-title="卫视" catchup="default" catchup-source="rtsp://115.233.41.137/TVOD/88888913/224/3221229422/110077577.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",凤凰中文
+http://192.168.2.1:9527/rtp/233.50.202.35:5140?fcc=115.233.41.137:8027
+#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://cdn.jsdelivr.net/gh/XSFTC/MY-IPTV@main/logo/凤凰资讯.png" group-title="卫视" catchup="default" catchup-source="rtsp://115.233.41.137/TVOD/88888913/224/3221229423/110077527.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",凤凰资讯
+http://192.168.2.1:9527/rtp/233.50.202.36:5140?fcc=115.233.41.137:8027
 #EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="https://cdn.jsdelivr.net/gh/XSFTC/MY-IPTV@main/logo/金鹰卡通.png" group-title="专业" catchup="default" catchup-source="rtsp://115.233.41.137/TVOD/88888913/224/3221229202/59229692.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",金鹰卡通
 http://192.168.2.1:9527/rtp/233.50.201.73:5140?fcc=115.233.41.137:8027
 #EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="https://cdn.jsdelivr.net/gh/XSFTC/MY-IPTV@main/logo/快乐垂钓.png" group-title="专业" catchup="default" catchup-source="rtsp://115.233.41.137/TVOD/88888913/224/3221229491/148775761.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",快乐垂钓
@@ -187,7 +191,3 @@ http://192.168.2.1:9527/rtp/233.50.200.182:5140?fcc=115.233.41.137:8027
 http://192.168.2.1:9527/rtp/233.50.200.183:5140?fcc=115.233.41.137:8027
 #EXTINF:-1 tvg-id="百视通视界" tvg-name="百视通视界" tvg-logo="https://cdn.jsdelivr.net/gh/XSFTC/MY-IPTV@main/logo/BESTV4K.png" group-title="专业" catchup="default" catchup-source="rtsp://115.233.41.137/TVOD/88888888/224/3221229446/112299869.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",BesTV-视界
 http://192.168.2.1:9527/rtp/233.50.200.185:5140?fcc=115.233.41.137:8027
-#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="https://cdn.jsdelivr.net/gh/XSFTC/MY-IPTV@main/logo/凤凰中文.png" group-title="卫视" catchup="default" catchup-source="rtsp://115.233.41.137/TVOD/88888913/224/3221229422/110077577.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",凤凰中文
-http://192.168.2.1:9527/rtp/233.50.202.35:5140?fcc=115.233.41.137:8027
-#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://cdn.jsdelivr.net/gh/XSFTC/MY-IPTV@main/logo/凤凰资讯.png" group-title="卫视" catchup="default" catchup-source="rtsp://115.233.41.137/TVOD/88888913/224/3221229423/110077527.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",凤凰资讯
-http://192.168.2.1:9527/rtp/233.50.202.36:5140?fcc=115.233.41.137:8027

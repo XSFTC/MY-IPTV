@@ -78,9 +78,9 @@ rtsp://115.233.41.137/PLTV/88888913/224/3221229476/147415727.smil
 #EXTINF:-1 tvg-id="温州都市生活" tvg-name="温州都市生活" tvg-logo="https://cdn.jsdelivr.net/gh/XSFTC/MY-IPTV@main/logo/温州都市生活.png" group-title="本地" catchup="default" catchup-source="rtsp://115.233.41.137/TVOD/88888913/224/3221229479/147415924.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",温州都市生活
 rtsp://115.233.41.137/PLTV/88888913/224/3221229479/147415924.smil
 #EXTINF:-1 tvg-id="衢州新闻" tvg-name="衢州新闻" tvg-logo="https://cdn.jsdelivr.net/gh/XSFTC/MY-IPTV@main/logo/衢州新闻综合.png" group-title="本地",衢州新闻综合
-http://192.168.2.1:9527/udp/233.50.202.11:5140
+http://192.168.2.1:9527/rtp/233.50.202.11:5140
 #EXTINF:-1 tvg-id="衢州公共" tvg-name="衢州公共" tvg-logo="https://cdn.jsdelivr.net/gh/XSFTC/MY-IPTV@main/logo/衢州公共.png" group-title="本地",衢州公共
-http://192.168.2.1:9527/udp/233.50.202.12:5140
+http://192.168.2.1:9527/rtp/233.50.202.12:5140
 #EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/XSFTC/MY-IPTV@main/logo/东方卫视.png" group-title="卫视" catchup="default" catchup-source="rtsp://115.233.41.137/TVOD/88888913/224/3221228140/10000100000000060000000002670196_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",东方卫视
 rtsp://115.233.41.137/PLTV/88888913/224/3221228140/10000100000000060000000002670196_0.smil
 #EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://cdn.jsdelivr.net/gh/XSFTC/MY-IPTV@main/logo/湖南卫视.png" group-title="卫视" catchup="default" catchup-source="rtsp://115.233.41.137/TVOD/88888913/224/3221227983/10000100000000060000000000794037_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",湖南卫视

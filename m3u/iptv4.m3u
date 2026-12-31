@@ -169,15 +169,13 @@ rtsp://115.233.41.137/PLTV/88888913/224/3221229419/110036300.smil
 rtsp://115.233.41.137/PLTV/88888888/224/3221229337/83511403.smil
 #EXTINF:-1 tvg-id="东方财经" tvg-name="东方财经" tvg-logo="https://cdn.jsdelivr.net/gh/XSFTC/MY-IPTV@main/logo/东方财经.png" group-title="专业" catchup="default" catchup-source="rtsp://115.233.41.137/TVOD/88888888/224/3221229443/112299972.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",东方财经
 rtsp://115.233.41.137/PLTV/88888888/224/3221229443/112299972.smil
-#EXTINF:-1 tvg-id="游戏风云" tvg-name="游戏风云" tvg-logo="https://cdn.jsdelivr.net/gh/XSFTC/MY-IPTV@main/logo/游戏风云.png" group-title="专业" catchup="default" catchup-source="rtsp://115.233.41.137/TVOD/88888888/224/3221228451/10000100000000060000000003667174_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",游戏风云
-rtsp://115.233.41.137/PLTV/88888888/224/3221228451/10000100000000060000000003667174_0.smil
 #EXTINF:-1 tvg-id="动漫秀场" tvg-name="动漫秀场" tvg-logo="https://cdn.jsdelivr.net/gh/XSFTC/MY-IPTV@main/logo/动漫秀场.png" group-title="专业" catchup="default" catchup-source="rtsp://115.233.41.137/TVOD/88888888/224/3221228460/10000100000000060000000003667176_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",动漫秀场
 rtsp://115.233.41.137/PLTV/88888888/224/3221228460/10000100000000060000000003667176_0.smil
 #EXTINF:-1 tvg-id="乐游" tvg-name="乐游" tvg-logo="https://cdn.jsdelivr.net/gh/XSFTC/MY-IPTV@main/logo/乐游.png" group-title="专业" catchup="default" catchup-source="rtsp://115.233.41.137/TVOD/88888888/224/3221228408/10000100000000060000000003667135_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",乐游
 rtsp://115.233.41.137/PLTV/88888888/224/3221228408/10000100000000060000000003667135_0.smil
 #EXTINF:-1 tvg-id="金色学堂" tvg-name="金色学堂" tvg-logo="https://cdn.jsdelivr.net/gh/XSFTC/MY-IPTV@main/logo/金色学堂.png" group-title="专业" catchup="default" catchup-source="rtsp://115.233.41.137/TVOD/88888888/224/3221229391/83511430.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",金色学堂
 rtsp://115.233.41.137/PLTV/88888888/224/3221229391/83511430.smil
-#EXTINF:-1 tvg-id="生活时尚" tvg-name="生活时尚" tvg-logo="https://cdn.jsdelivr.net/gh/XSFTC/MY-IPTV@main/logo/生活时尚.png" group-title="专业" catchup="default" catchup-source="rtsp://115.233.41.137/TVOD/88888888/224/3221228455/10000100000000060000000003667173_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",生活时尚
+#EXTINF:-1 tvg-id="智力体育" tvg-name="智力体育" tvg-logo="https://cdn.jsdelivr.net/gh/XSFTC/MY-IPTV@main/logo/智力体育.png" group-title="专业" catchup="default" catchup-source="rtsp://115.233.41.137/TVOD/88888888/224/3221228455/10000100000000060000000003667173_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",智力体育
 rtsp://115.233.41.137/PLTV/88888888/224/3221228455/10000100000000060000000003667173_0.smil
 #EXTINF:-1 tvg-id="欢笑剧场" tvg-name="欢笑剧场" tvg-logo="https://cdn.jsdelivr.net/gh/XSFTC/MY-IPTV@main/logo/多彩文体.png" group-title="专业" catchup="default" catchup-source="rtsp://115.233.41.137/TVOD/88888888/224/3221228413/10000100000000060000000003667136_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",多彩文体
 rtsp://115.233.41.137/PLTV/88888888/224/3221228413/10000100000000060000000003667136_0.smil
